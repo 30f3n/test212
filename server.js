@@ -1,0 +1,12 @@
+{
+"name":"discord-pro",
+"version":"1.0.0",
+"main":"server.js",
+"dependencies":{
+"discord.js":"^14.0.0",
+"express":"^4.18.2",
+"express-session":"^1.17.3",
+"node-fetch":"^2.6.7",
+"dotenv":"^16.0.0"
+}
+}
